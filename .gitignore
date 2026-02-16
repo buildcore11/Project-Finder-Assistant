@@ -1,0 +1,32 @@
+# Environment variables (Sensitive)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+.venv/
+.env/
+
+# Node/Frontend
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel
+.eslintcache
+
+# Backups and Logs
+src_backup/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
