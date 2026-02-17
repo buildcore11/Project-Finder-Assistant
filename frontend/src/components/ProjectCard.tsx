@@ -17,16 +17,22 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
     return (
         <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-300 group">
             <div className="flex justify-between items-start mb-4">
-                <div>
-                    <h3 className="text-xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+                <div className="flex-1 min-w-0">
+                    <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors truncate">
                         {project.name}
                     </h3>
-                    <p className="text-sm text-gray-500">by {project.owner}</p>
+                    <p className="text-xs text-gray-500 font-medium">by {project.owner}</p>
                 </div>
                 <div className={`px-3 py-1 rounded-full text-xs font-semibold border ${currentColor}`}>
                     {project.difficulty}
                 </div>
             </div>
+
+            {project.description && (
+                <p className="text-xs text-gray-600 line-clamp-2 mb-3 leading-relaxed">
+                    {project.description}
+                </p>
+            )}
 
             <div className="flex gap-4 mb-4 text-sm font-medium">
                 <span className="bg-gray-100 text-gray-600 px-2 py-0.5 rounded italic">#{project.language}</span>
